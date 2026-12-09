@@ -5,35 +5,35 @@
 #
 # Tarball URLs below correspond to the canonical versioned aliases emitted by:
 #   python3 onlymemes-distro/publish-r2-release.py \
-#     --product om --version v0.9.4 --channel stable \
+#     --product om --version v0.9.8 --channel stable \
 #     --artifacts-dir ./dist/om --bucket om-release
-# from `onlymemes-distro/build-om.py --product-version 0.9.4` archives
-# (`onlymemes-om-<target>-0.9.4-<rev12>.tar.gz` -> `om-0.9.4-<target>.tar.gz`).
+# from `onlymemes-distro/build-om.py --product-version 0.9.8` archives
+# (`onlymemes-om-<target>-0.9.8-<rev12>.tar.gz` -> `om-0.9.8-<target>.tar.gz`).
 #
 # Before publishing this formula to the `om-hq/homebrew-tap` repository,
 # replace each placeholder `sha256` below with the verified digest from:
-#   https://release.om.network/om/v0.9.4/SHA256SUMS (signed by SHA256SUMS.asc)
+#   https://release.om.network/om/v0.9.8/SHA256SUMS (signed by SHA256SUMS.asc)
 class Om < Formula
   desc "Layer 2 Agent Control Plane (om, omd, om-desk, and bundled MCP runtime)"
   homepage "https://om.network"
-  version "0.9.4"
+  version "0.9.8"
   license "Proprietary"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://release.om.network/om/v0.9.4/om-0.9.4-darwin-arm64.tar.gz"
-    sha256 "06ac1cc18976836f0945e9279191dfb6cae8e85ab54568b6be0959b25b3d4fe9"
+    url "https://release.om.network/om/v0.9.8/om-0.9.8-darwin-arm64.tar.gz"
+    sha256 "ee523df4f1078aeea835d2236c2f570116756013e430e394115d24091a1c9233"
   end
 
   on_linux do
     on_intel do
-      url "https://release.om.network/om/v0.9.4/om-0.9.4-linux-x64.tar.gz"
-      sha256 "a425f00e4f40e86033a03bd78afedef4c9f428957da2b067c682e955781c02cc"
+      url "https://release.om.network/om/v0.9.8/om-0.9.8-linux-x64.tar.gz"
+      sha256 "fbf72637ed7b6006563b26304188c0c917fd27e7afdbd1669a0a1f411fc12064"
     end
 
     on_arm do
-      url "https://release.om.network/om/v0.9.4/om-0.9.4-linux-arm64.tar.gz"
-      sha256 "8083d2ec429255ee28a7d03d0d9896716f880f45677734fe3f5fce543ff5e1de"
+      url "https://release.om.network/om/v0.9.8/om-0.9.8-linux-arm64.tar.gz"
+      sha256 "0c440c81b7972ab39053ea3cf88e6b983bf60ffc83c7888e1f5dfcbef55d0bc3"
     end
   end
 
